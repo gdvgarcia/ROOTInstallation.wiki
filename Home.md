@@ -60,6 +60,8 @@ $ sudo make install
 
 $ vi ~/.bash_profile PATH=/usr/local/bin:$PATH:$HOME/bin
 
+Close your terminal. Open it again and check the version :
+
 $ cmake --version
 
 Go back to the build directory ($ cd --  $ /home/[insert-here-your-user-name]/root6/root_v6.20.04-build).)
