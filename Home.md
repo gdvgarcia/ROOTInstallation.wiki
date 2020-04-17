@@ -22,6 +22,7 @@ Meanwhile, we can download the required and (some) recommended packages for the 
 $ sudo yum install git cmake gcc-c++ gcc binutils libX11-devel libXpm-devel libXft-devel libXext-devel
 
 (these are only strongly recommended and some of them might no be available when you try to install) 
+
 $ sudo yum install gcc-gfortran openssl-devel pcre-devel mesa-libGL-devel mesa-libGLU-devel glew-devel ftgl-devel mysql-devel fftw-devel cfitsio-devel graphviz-devel avahi-compat-libdns_sd-devel libldap-dev python-devel libxml2-devel gsl-static
 
 Ando also we can create the directory where we are going to keep the root with : 
@@ -84,6 +85,7 @@ Some tests may fail, but do not worry about them.
 
 Now, continue with the cmake : 
 (where N is the number of available cores)
+
 $ cmake --build . -- -jN 
 
 This may take one hour or more.
@@ -103,7 +105,7 @@ And this is the way I installed, so I tested that it works.
 Remember it can get outdated. April 2020 (last test).
 
 
-
+Keywords : Download root cern for Centos 7. install root cern for Centos 7. dowloading root cern for Centos 7. build root cern for Centos 7 . building root cern for Centos 7. root in for Centos 7. 
 
 
 
