@@ -105,7 +105,7 @@ And this is the way I installed, so I tested that it works.
 Remember it can get outdated. April 2020 (last test).
 
 
-Keywords : Download root cern for Centos 7. install root cern for Centos 7. dowloading root cern for Centos 7. build root cern for Centos 7 . building root cern for Centos 7. root in for Centos 7. 
+Keywords : Download root cern for Centos 7. install root cern for Centos 7. dowloading root cern for Centos 7. build root cern for Centos 7 . building root cern for Centos 7. root in for Centos 7. Full download root explanation.
 
 
 
