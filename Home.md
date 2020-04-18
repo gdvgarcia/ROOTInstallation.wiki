@@ -43,11 +43,11 @@ $ tar xfzv root_v6.20.04.source.tar.gz
 
 Now, we create the building directory (It is not supported to build ROOT on the source directory) and go to this directory:
 
-$ mkdir root_v6.20.04-build
+$ mkdir root-6.20.04-build
 
-$ cd root_v6.20.04-build
+$ cd root-6.20.04-build
 
-Here, we can start building the root with the cmake (you need a cmake version 3.9 or higher, if you do not know your version, try it and it will tell you if you need to update - how to update after the next command) build-generator tool (we will need to insert the path to the source) : 
+Here, we can start building the root with the cmake (you need a cmake version 3.9 or higher, if you do not know your version, check it with $ cmake --version - how to update after the next command) build-generator tool (we will need to insert the path to the source) : 
 
 $ cmake /home/[insert-here-your-user-name]/root6/root-6.20.04
 
@@ -77,7 +77,7 @@ Close your terminal. Open it again and check the version :
 
 $ cmake --version
 
-Go back to the build directory ($ cd --  $ cd /home/[insert-here-your-user-name]/root6/root_v6.20.04-build) and try cmake again.)
+Go back to the build directory ($ cd --  $ cd /home/[insert-here-your-user-name]/root6/root-6.20.04-build) and try cmake again.)
 
 ### Back to building
 
