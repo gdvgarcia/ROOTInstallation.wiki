@@ -90,6 +90,24 @@ $ cmake --build . -- -jN
 
 This may take one hour or more.
 
+(If you had an error at this point, delete everything in the file -build, delete the file extracted and extract again, but now make sure once again you have all the packages, trying to downloading them again, and the cmake update. Make the cmake again and build again. This should work now.)
+
+Finally, just use this command to make it possible to open the root only with the simple command $ root at the terminal : 
+
+$ source /home/[insert-here-your-username]/root6/root-6.20.04-build/bin/thisroot.sh
+
+And now, you have everything done. Start using root with the command : 
+
+$ root 
+
+And you can close the root with : 
+
+$ .q
+
+In the terminal where root is open (what usually says : root[i] ; so type : root[i] .q ).
+
+That's all folks !! I hope it works for you.
+
 
 
 ### My sources :  
