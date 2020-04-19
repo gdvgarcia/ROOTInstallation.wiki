@@ -1,6 +1,6 @@
 ## Welcome to the ROOTInstallation !
 
-This is a step by step tutorial that show how to open the root - CERN in a CentOS 7 ( my CentOS 7 PC is totally new). So this is all you need to do to get the ROOT - no advanced feautures - in your machine.
+This is a step by step tutorial that show how to open the root - CERN in a CentOS 7 ( my CentOS 7 PC is totally new). So this is all you need to do to get the ROOT - no advanced features - in your machine.
 
 If you want only the commands to put in your terminal, you can go to the code in this repertory. 
 
