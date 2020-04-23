@@ -6,6 +6,10 @@ If you want only the commands to put in your terminal, you can go to the code in
 
 This was created and tested in April 2020.
 
+In a Ubuntu do not forget of building essentials with : 
+
+$ sudo apt-get install build-essential
+
 ### Downloading
 
 
