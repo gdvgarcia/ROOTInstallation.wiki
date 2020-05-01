@@ -10,7 +10,45 @@ In a Ubuntu do not forget of building essentials with :
 
 $ sudo apt-get install build-essential
 
-### Downloading
+### Fastest way : install with binaries
+
+We first download the required and (some) recommended packages for the root with(remembering to confirm the installation with y): 
+
+$ sudo yum install git cmake gcc-c++ gcc binutils libX11-devel libXpm-devel libXft-devel libXext-devel
+
+(these are only strongly recommended and some of them might no be available when you try to install) 
+
+$ sudo yum install gcc-gfortran openssl-devel pcre-devel mesa-libGL-devel mesa-libGLU-devel glew-devel ftgl-devel mysql-devel fftw-devel cfitsio-devel graphviz-devel avahi-compat-libdns_sd-devel libldap-dev python-devel libxml2-devel gsl-static
+
+To be sure that we are in the same place in the terminal : 
+
+$ cd --
+
+Then we download the binaries from the official website : 
+
+$ wget https://root.cern/download/root_v6.18.04.Linux-centos7-x86_64-gcc4.8.tar.gz
+
+We decompress and the root is downloaded : 
+
+$ tar xfzv root_v6.18.04.Linux-centos7-x86_64-gcc4.8.tar.gz
+
+Finally, just use this command to make it possible to open the root only with the simple command $ root at the terminal : 
+
+$ source /home/[insert-here-your-username]/root/bin/thisroot.sh
+
+And now, you have everything done. Start using root with the command : 
+
+$ root 
+
+And you can close the root with : 
+
+$ .q
+
+In the terminal where root is open (what usually says : root[i] ; so type : root[i] .q ).
+
+That's all folks !! I hope it works for you.
+
+### If you want to build from source :
 
 
 First we will download the root source(we are getting the Old root Release 6.20/04 - 2020-04-01) from [https://root.cern.ch/content/release-62004](https://root.cern.ch/content/release-62004) at /home/user .
