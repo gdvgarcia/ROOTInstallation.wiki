@@ -142,6 +142,8 @@ Then add this line of code to a new last line of the bash document :
 
 $ source /home/[insert-here-your-username]/root6/root-6.20.04-build/bin/thisroot.sh
 
+Save the document and close the terminal.
+
 Or do it for each terminal you open : 
 
 $ source /home/[insert-here-your-username]/root6/root-6.20.04-build/bin/thisroot.sh
